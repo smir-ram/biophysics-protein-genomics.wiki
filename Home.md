@@ -4,3 +4,8 @@ Exploring the intersection of artificial intelligence and the intricate realms o
 
 > [CodonCraft](https://github.com/smir-ram/biophysics-protein-genomics/wiki/CodonCraft-ProGen:-Precision-Translation-Model-for-Optimal-Bacterial-Expression-(with-Attention))
 
+
+# Data
+> [NCBI - API](https://www.ncbi.nlm.nih.gov/home/develop/api/)
+
+
